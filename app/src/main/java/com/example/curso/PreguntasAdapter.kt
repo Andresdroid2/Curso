@@ -13,7 +13,7 @@ import com.example.curso.PantillasUnidades.Pregunta
 class PreguntasAdapter(
     private val preguntas: MutableList<Pregunta>,
     private val onEliminarClick: (Int) -> Unit,
-    private val recyclerView: RecyclerView? = null // Se pasa el RecyclerView
+    private val recyclerView: RecyclerView? = null
 ) : RecyclerView.Adapter<PreguntasAdapter.PreguntaViewHolder>() {
 
     class PreguntaViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {

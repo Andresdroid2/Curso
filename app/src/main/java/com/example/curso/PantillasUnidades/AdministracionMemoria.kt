@@ -19,7 +19,7 @@ object AdministracionMemoria {
             id = "bienvenida_e_introduccion",
             titulo = "Bienvenida e introducción",
             conceptos = listOf("Objetivos del curso", "Cómo usar la plataforma", "Sistema de evaluación"),
-            videoUrl = "https://www.youtube.com/watch?v=REEMPLAZA_ID_1",
+            videoUrl = "https://www.youtube.com/watch?v=QgMw6wuKVHg",
             evaluacion = listOf(
                 Pregunta(
                     "¿Qué porcentaje mínimo necesitas para aprobar un parcial?",
@@ -43,7 +43,7 @@ object AdministracionMemoria {
             id = "fundamentos_del_curso",
             titulo = "Fundamentos del curso",
             conceptos = listOf("Conceptos básicos", "Vocabulario clave", "Ejemplos prácticos"),
-            videoUrl = "https://www.youtube.com/watch?v=REEMPLAZA_ID_2",
+            videoUrl = "https://www.youtube.com/watch?v=q1ULJ92aldE",
             evaluacion = listOf(
                 Pregunta(
                     "¿Para qué sirve el vocabulario clave de la unidad?",
@@ -67,7 +67,7 @@ object AdministracionMemoria {
             id = "cierre_y_certificacion",
             titulo = "Cierre y certificación",
             conceptos = listOf("Repaso general", "Cómo obtener el certificado", "Próximos pasos"),
-            videoUrl = "https://www.youtube.com/watch?v=REEMPLAZA_ID_3",
+            videoUrl = "https://www.youtube.com/watch?v=tua4SVV-GSE",
             evaluacion = listOf(
                 Pregunta(
                     "¿Qué incluye el certificado?",
